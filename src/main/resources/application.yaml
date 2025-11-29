@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: EmployeeManagmenet
+
+
+  datasource:
+    # Use environment variables or abstract the URL
+    url: jdbc:mysql://localhost:3306/EmployeeManagementSystem
+    username: root
+    password: Root@123
+    # Spring Boot auto-detects the driver from the URL
+  jpa:
+    hibernate:
+      # Use 'update' or 'none' for safer DDL management
+      ddl-auto: update
+    show-sql: true
+    # Remove the explicit 'org.hibernate.dialect.MySQLDialect'
+    # Spring Boot will auto-configure the correct dialect
